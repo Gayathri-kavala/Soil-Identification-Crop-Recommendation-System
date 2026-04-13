@@ -1,4 +1,4 @@
-# Soil-Identification-Crop-Recommendation-System
+<img width="1391" height="636" alt="image" src="https://github.com/user-attachments/assets/f581a213-28c9-4462-82b8-d2e9a0a10600" /># Soil-Identification-Crop-Recommendation-System
 # 🌱 Soil Identification & Crop Recommendation System
 
 ## 🔍 Overview
@@ -23,10 +23,6 @@ This project uses machine learning to recommend the most suitable crops based on
 ## 📈 Model Used
 
 Random Forest Classifier achieved high accuracy in predicting suitable crops.
-
-## 📸 Output Example
-
-![Prediction Output](images/output.png)
 
 ## 💡 Key Insights
 
